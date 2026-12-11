@@ -1,0 +1,901 @@
+[
+  {
+    "name": "Chicken Adobo",
+    "description": "The national favorite — chicken braised in soy sauce, vinegar, garlic and bay leaf.",
+    "category": "ulam",
+    "servings": 4,
+    "prepTime": 0,
+    "cookTime": 45,
+    "instructions": [
+      "Marinate chicken in soy sauce, crushed garlic and pepper for 15 minutes.",
+      "Sear the chicken in oil until lightly browned.",
+      "Add the marinade, vinegar and bay leaves. Do not stir until it boils.",
+      "Simmer covered for 25–30 minutes until tender and the sauce thickens.",
+      "Serve hot with steamed rice."
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken (cut-ups)",
+        "quantity": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "Toyo (soy sauce)",
+        "quantity": 120,
+        "unit": "ml"
+      },
+      {
+        "name": "Suka (vinegar)",
+        "quantity": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "Bawang (garlic)",
+        "quantity": 0.05,
+        "unit": "kg"
+      },
+      {
+        "name": "Laurel (bay leaf)",
+        "quantity": 0.25,
+        "unit": "pack"
+      },
+      {
+        "name": "Black pepper",
+        "quantity": 3,
+        "unit": "g"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 30,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.5,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "name": "Sinigang na Baboy",
+    "description": "Sour tamarind soup with pork and fresh vegetables — comfort in a bowl.",
+    "category": "ulam",
+    "servings": 4,
+    "prepTime": 0,
+    "cookTime": 60,
+    "instructions": [
+      "Boil pork with onion and tomato until tender (about 40 minutes).",
+      "Add gabi and cook until soft to thicken the broth.",
+      "Stir in sinigang mix and season with patis.",
+      "Add sitaw, talong and chili; cook 5 minutes.",
+      "Add kangkong last, turn off the heat and serve with rice."
+    ],
+    "ingredients": [
+      {
+        "name": "Pork kasim",
+        "quantity": 0.75,
+        "unit": "kg"
+      },
+      {
+        "name": "Sinigang mix (sampaloc)",
+        "quantity": 1,
+        "unit": "pack"
+      },
+      {
+        "name": "Kangkong",
+        "quantity": 1,
+        "unit": "bundle"
+      },
+      {
+        "name": "Sitaw (string beans)",
+        "quantity": 0.5,
+        "unit": "bundle"
+      },
+      {
+        "name": "Talong (eggplant)",
+        "quantity": 0.25,
+        "unit": "kg"
+      },
+      {
+        "name": "Kamatis (tomato)",
+        "quantity": 0.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Sibuyas (onion)",
+        "quantity": 0.1,
+        "unit": "kg"
+      },
+      {
+        "name": "Gabi (taro)",
+        "quantity": 0.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Siling haba",
+        "quantity": 2,
+        "unit": "pc"
+      },
+      {
+        "name": "Patis (fish sauce)",
+        "quantity": 20,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.5,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "name": "Ginisang Monggo",
+    "description": "Hearty sautéed mung bean stew with malunggay and crispy tokwa. Budget-friendly protein.",
+    "category": "ulam",
+    "servings": 4,
+    "prepTime": 0,
+    "cookTime": 50,
+    "instructions": [
+      "Boil monggo in 5 cups of water until soft and split (about 30 minutes).",
+      "Fry cubed tokwa until golden; set aside.",
+      "Sauté garlic, onion and tomato, then add the cooked monggo.",
+      "Season with salt, simmer 5 minutes, then add malunggay leaves and tokwa."
+    ],
+    "ingredients": [
+      {
+        "name": "Monggo (mung beans)",
+        "quantity": 0.25,
+        "unit": "kg"
+      },
+      {
+        "name": "Tokwa (firm tofu)",
+        "quantity": 2,
+        "unit": "pc"
+      },
+      {
+        "name": "Malunggay",
+        "quantity": 1,
+        "unit": "bundle"
+      },
+      {
+        "name": "Bawang (garlic)",
+        "quantity": 0.03,
+        "unit": "kg"
+      },
+      {
+        "name": "Sibuyas (onion)",
+        "quantity": 0.08,
+        "unit": "kg"
+      },
+      {
+        "name": "Kamatis (tomato)",
+        "quantity": 0.15,
+        "unit": "kg"
+      },
+      {
+        "name": "Salt",
+        "quantity": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 30,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.5,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "name": "Tortang Talong",
+    "description": "Grilled eggplant dipped in beaten egg and pan-fried into a golden omelette.",
+    "category": "ulam",
+    "servings": 2,
+    "prepTime": 0,
+    "cookTime": 25,
+    "instructions": [
+      "Grill or broil eggplants until the skin is charred; peel.",
+      "Flatten each eggplant with a fork, keeping the stem.",
+      "Dip in beaten egg seasoned with salt and pepper.",
+      "Pan-fry each side until golden. Serve with rice and banana ketchup."
+    ],
+    "ingredients": [
+      {
+        "name": "Talong (eggplant)",
+        "quantity": 0.3,
+        "unit": "kg"
+      },
+      {
+        "name": "Egg",
+        "quantity": 3,
+        "unit": "pc"
+      },
+      {
+        "name": "Salt",
+        "quantity": 3,
+        "unit": "g"
+      },
+      {
+        "name": "Black pepper",
+        "quantity": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 30,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.25,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "name": "Tinolang Manok",
+    "description": "Gingery chicken soup with sayote and malunggay — light, nourishing and warming.",
+    "category": "ulam",
+    "servings": 4,
+    "prepTime": 0,
+    "cookTime": 45,
+    "instructions": [
+      "Sauté ginger, garlic and onion in oil until fragrant.",
+      "Add chicken and patis; cook until the chicken turns opaque.",
+      "Pour in 6 cups water and simmer for 25 minutes.",
+      "Add sayote and cook until tender; finish with malunggay leaves."
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken (cut-ups)",
+        "quantity": 0.75,
+        "unit": "kg"
+      },
+      {
+        "name": "Luya (ginger)",
+        "quantity": 0.05,
+        "unit": "kg"
+      },
+      {
+        "name": "Sayote (chayote)",
+        "quantity": 2,
+        "unit": "pc"
+      },
+      {
+        "name": "Malunggay",
+        "quantity": 1,
+        "unit": "bundle"
+      },
+      {
+        "name": "Bawang (garlic)",
+        "quantity": 0.02,
+        "unit": "kg"
+      },
+      {
+        "name": "Sibuyas (onion)",
+        "quantity": 0.08,
+        "unit": "kg"
+      },
+      {
+        "name": "Patis (fish sauce)",
+        "quantity": 30,
+        "unit": "ml"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 15,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.5,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "name": "Sinigang na Bangus",
+    "description": "Milkfish in a tangy tamarind broth with vegetables. A lighter sinigang.",
+    "category": "ulam",
+    "servings": 4,
+    "prepTime": 0,
+    "cookTime": 35,
+    "instructions": [
+      "Boil water with tomato and onion for 5 minutes.",
+      "Add sinigang mix and okra, then the bangus slices.",
+      "Simmer gently for 10 minutes; season with patis.",
+      "Add kangkong and chili, turn off the heat and serve."
+    ],
+    "ingredients": [
+      {
+        "name": "Bangus (milkfish)",
+        "quantity": 0.6,
+        "unit": "kg"
+      },
+      {
+        "name": "Sinigang mix (sampaloc)",
+        "quantity": 1,
+        "unit": "pack"
+      },
+      {
+        "name": "Kangkong",
+        "quantity": 1,
+        "unit": "bundle"
+      },
+      {
+        "name": "Okra",
+        "quantity": 0.15,
+        "unit": "kg"
+      },
+      {
+        "name": "Kamatis (tomato)",
+        "quantity": 0.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Sibuyas (onion)",
+        "quantity": 0.1,
+        "unit": "kg"
+      },
+      {
+        "name": "Siling haba",
+        "quantity": 2,
+        "unit": "pc"
+      },
+      {
+        "name": "Patis (fish sauce)",
+        "quantity": 20,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.5,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "name": "Pancit Bihon",
+    "description": "Stir-fried rice noodles with chicken and vegetables — perfect for sharing.",
+    "category": "ulam",
+    "servings": 5,
+    "prepTime": 0,
+    "cookTime": 35,
+    "instructions": [
+      "Soak bihon in water for 10 minutes; drain.",
+      "Boil the chicken, shred, and keep 2 cups of the broth.",
+      "Sauté garlic and onion, add chicken and vegetables.",
+      "Pour in broth and soy sauce, add noodles and toss until absorbed.",
+      "Serve with calamansi."
+    ],
+    "ingredients": [
+      {
+        "name": "Bihon noodles",
+        "quantity": 1,
+        "unit": "pack"
+      },
+      {
+        "name": "Chicken (cut-ups)",
+        "quantity": 0.3,
+        "unit": "kg"
+      },
+      {
+        "name": "Repolyo (cabbage)",
+        "quantity": 0.25,
+        "unit": "kg"
+      },
+      {
+        "name": "Carrot",
+        "quantity": 0.15,
+        "unit": "kg"
+      },
+      {
+        "name": "Sitaw (string beans)",
+        "quantity": 0.25,
+        "unit": "bundle"
+      },
+      {
+        "name": "Bawang (garlic)",
+        "quantity": 0.02,
+        "unit": "kg"
+      },
+      {
+        "name": "Sibuyas (onion)",
+        "quantity": 0.08,
+        "unit": "kg"
+      },
+      {
+        "name": "Toyo (soy sauce)",
+        "quantity": 60,
+        "unit": "ml"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 30,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "name": "Adobong Kangkong",
+    "description": "Water spinach cooked adobo-style. Ready in 15 minutes and costs very little.",
+    "category": "ulam",
+    "servings": 3,
+    "prepTime": 0,
+    "cookTime": 15,
+    "instructions": [
+      "Sauté plenty of garlic in oil until golden.",
+      "Add the kangkong stalks first, then the leaves.",
+      "Pour in soy sauce and vinegar; let it boil without stirring.",
+      "Season with pepper and cook 2–3 minutes. Serve with rice."
+    ],
+    "ingredients": [
+      {
+        "name": "Kangkong",
+        "quantity": 2,
+        "unit": "bundle"
+      },
+      {
+        "name": "Bawang (garlic)",
+        "quantity": 0.03,
+        "unit": "kg"
+      },
+      {
+        "name": "Toyo (soy sauce)",
+        "quantity": 45,
+        "unit": "ml"
+      },
+      {
+        "name": "Suka (vinegar)",
+        "quantity": 30,
+        "unit": "ml"
+      },
+      {
+        "name": "Black pepper",
+        "quantity": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 20,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.4,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "name": "Ginataang Kalabasa at Sitaw",
+    "description": "Squash and string beans simmered in creamy coconut milk.",
+    "category": "ulam",
+    "servings": 4,
+    "prepTime": 0,
+    "cookTime": 30,
+    "instructions": [
+      "Sauté garlic and onion.",
+      "Add cubed kalabasa and coconut milk; simmer 10 minutes.",
+      "Add sitaw and cook until tender. Season with salt."
+    ],
+    "ingredients": [
+      {
+        "name": "Kalabasa (squash)",
+        "quantity": 0.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Sitaw (string beans)",
+        "quantity": 1,
+        "unit": "bundle"
+      },
+      {
+        "name": "Gata (coconut milk)",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "Bawang (garlic)",
+        "quantity": 0.02,
+        "unit": "kg"
+      },
+      {
+        "name": "Sibuyas (onion)",
+        "quantity": 0.08,
+        "unit": "kg"
+      },
+      {
+        "name": "Salt",
+        "quantity": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 15,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.5,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "name": "Ginisang Sardinas at Pechay",
+    "description": "Canned sardines sautéed with tomato and pechay — the ultimate student ulam.",
+    "category": "ulam",
+    "servings": 2,
+    "prepTime": 0,
+    "cookTime": 15,
+    "instructions": [
+      "Sauté garlic, onion and tomato.",
+      "Add sardines with sauce and ½ cup water; simmer 3 minutes.",
+      "Add pechay and cook until just wilted."
+    ],
+    "ingredients": [
+      {
+        "name": "Canned sardines",
+        "quantity": 2,
+        "unit": "can"
+      },
+      {
+        "name": "Pechay",
+        "quantity": 1,
+        "unit": "bundle"
+      },
+      {
+        "name": "Kamatis (tomato)",
+        "quantity": 0.1,
+        "unit": "kg"
+      },
+      {
+        "name": "Bawang (garlic)",
+        "quantity": 0.01,
+        "unit": "kg"
+      },
+      {
+        "name": "Sibuyas (onion)",
+        "quantity": 0.05,
+        "unit": "kg"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 15,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.25,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "name": "Pritong Tilapia",
+    "description": "Crispy fried tilapia served with tomato-onion salad.",
+    "category": "ulam",
+    "servings": 3,
+    "prepTime": 0,
+    "cookTime": 25,
+    "instructions": [
+      "Clean the tilapia, score the sides and rub with salt.",
+      "Fry in hot oil 6–7 minutes per side until crisp.",
+      "Toss sliced tomato and onion for the side salad."
+    ],
+    "ingredients": [
+      {
+        "name": "Tilapia",
+        "quantity": 0.6,
+        "unit": "kg"
+      },
+      {
+        "name": "Salt",
+        "quantity": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Kamatis (tomato)",
+        "quantity": 0.15,
+        "unit": "kg"
+      },
+      {
+        "name": "Sibuyas (onion)",
+        "quantity": 0.05,
+        "unit": "kg"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 120,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.4,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "name": "Beef Kare-Kare",
+    "description": "Rich peanut stew with beef and vegetables, served with bagoong. A special-occasion dish.",
+    "category": "ulam",
+    "servings": 6,
+    "prepTime": 0,
+    "cookTime": 120,
+    "instructions": [
+      "Boil beef until very tender (about 1½ hours). Reserve broth.",
+      "Sauté garlic and onion, add beef and broth.",
+      "Stir in peanut butter and simmer until thick.",
+      "Blanch the vegetables separately and arrange on top.",
+      "Serve with bagoong on the side."
+    ],
+    "ingredients": [
+      {
+        "name": "Beef brisket",
+        "quantity": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "Peanut butter (kare-kare)",
+        "quantity": 1,
+        "unit": "pack"
+      },
+      {
+        "name": "Talong (eggplant)",
+        "quantity": 0.3,
+        "unit": "kg"
+      },
+      {
+        "name": "Sitaw (string beans)",
+        "quantity": 1,
+        "unit": "bundle"
+      },
+      {
+        "name": "Pechay",
+        "quantity": 2,
+        "unit": "bundle"
+      },
+      {
+        "name": "Bawang (garlic)",
+        "quantity": 0.03,
+        "unit": "kg"
+      },
+      {
+        "name": "Sibuyas (onion)",
+        "quantity": 0.1,
+        "unit": "kg"
+      },
+      {
+        "name": "Bagoong alamang",
+        "quantity": 0.5,
+        "unit": "pack"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 30,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.75,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "name": "Sinangag at Itlog",
+    "description": "Garlic fried rice with sunny-side-up eggs. The classic Filipino almusal.",
+    "category": "ulam",
+    "servings": 2,
+    "prepTime": 0,
+    "cookTime": 15,
+    "instructions": [
+      "Fry minced garlic in oil until golden; remove half for topping.",
+      "Add day-old rice and salt; stir-fry until heated through.",
+      "Fry the eggs sunny side up. Top rice with toasted garlic."
+    ],
+    "ingredients": [
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.3,
+        "unit": "kg"
+      },
+      {
+        "name": "Egg",
+        "quantity": 4,
+        "unit": "pc"
+      },
+      {
+        "name": "Bawang (garlic)",
+        "quantity": 0.03,
+        "unit": "kg"
+      },
+      {
+        "name": "Salt",
+        "quantity": 3,
+        "unit": "g"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 30,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "name": "Lumpiang Gulay",
+    "description": "Crispy vegetable spring rolls with tokwa. Great for merienda.",
+    "category": "ulam",
+    "servings": 4,
+    "prepTime": 0,
+    "cookTime": 40,
+    "instructions": [
+      "Sauté garlic, onion, tokwa and julienned vegetables; season with soy sauce.",
+      "Cool the filling, then wrap tightly in lumpia wrappers.",
+      "Deep-fry until golden. Serve with vinegar-garlic dip."
+    ],
+    "ingredients": [
+      {
+        "name": "Lumpia wrapper",
+        "quantity": 1,
+        "unit": "pack"
+      },
+      {
+        "name": "Repolyo (cabbage)",
+        "quantity": 0.25,
+        "unit": "kg"
+      },
+      {
+        "name": "Carrot",
+        "quantity": 0.15,
+        "unit": "kg"
+      },
+      {
+        "name": "Sitaw (string beans)",
+        "quantity": 0.5,
+        "unit": "bundle"
+      },
+      {
+        "name": "Patatas (potato)",
+        "quantity": 0.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Tokwa (firm tofu)",
+        "quantity": 1,
+        "unit": "pc"
+      },
+      {
+        "name": "Bawang (garlic)",
+        "quantity": 0.02,
+        "unit": "kg"
+      },
+      {
+        "name": "Sibuyas (onion)",
+        "quantity": 0.05,
+        "unit": "kg"
+      },
+      {
+        "name": "Toyo (soy sauce)",
+        "quantity": 20,
+        "unit": "ml"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 200,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "name": "Turon",
+    "description": "Caramelized banana spring rolls — the favorite street merienda.",
+    "category": "ulam",
+    "servings": 4,
+    "prepTime": 0,
+    "cookTime": 25,
+    "instructions": [
+      "Slice saba lengthwise and roll in brown sugar.",
+      "Wrap in lumpia wrapper and seal with water.",
+      "Fry, sprinkling sugar into the oil so it caramelizes onto the rolls."
+    ],
+    "ingredients": [
+      {
+        "name": "Saging na saba",
+        "quantity": 0.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Lumpia wrapper",
+        "quantity": 0.5,
+        "unit": "pack"
+      },
+      {
+        "name": "Brown sugar",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cooking oil",
+        "quantity": 200,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "name": "Pinakbet",
+    "description": "Ilocano vegetable medley with bagoong and a little pork.",
+    "category": "ulam",
+    "servings": 4,
+    "prepTime": 0,
+    "cookTime": 35,
+    "instructions": [
+      "Render the pork until crisp, then sauté garlic, onion and tomato.",
+      "Add bagoong and a cup of water.",
+      "Add kalabasa first, then the remaining vegetables.",
+      "Cover and simmer until vegetables are just tender. Avoid over-stirring."
+    ],
+    "ingredients": [
+      {
+        "name": "Kalabasa (squash)",
+        "quantity": 0.25,
+        "unit": "kg"
+      },
+      {
+        "name": "Ampalaya",
+        "quantity": 0.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Talong (eggplant)",
+        "quantity": 0.25,
+        "unit": "kg"
+      },
+      {
+        "name": "Okra",
+        "quantity": 0.15,
+        "unit": "kg"
+      },
+      {
+        "name": "Sitaw (string beans)",
+        "quantity": 0.5,
+        "unit": "bundle"
+      },
+      {
+        "name": "Pork liempo",
+        "quantity": 0.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Bagoong alamang",
+        "quantity": 0.3,
+        "unit": "pack"
+      },
+      {
+        "name": "Bawang (garlic)",
+        "quantity": 0.02,
+        "unit": "kg"
+      },
+      {
+        "name": "Sibuyas (onion)",
+        "quantity": 0.08,
+        "unit": "kg"
+      },
+      {
+        "name": "Kamatis (tomato)",
+        "quantity": 0.15,
+        "unit": "kg"
+      },
+      {
+        "name": "Rice (bigas)",
+        "quantity": 0.5,
+        "unit": "kg"
+      }
+    ]
+  }
+]

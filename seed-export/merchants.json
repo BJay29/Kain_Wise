@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Aling Nena's Carinderia",
+    "description": "Home-style ulam cooked fresh every morning since 1998.",
+    "area": "centro",
+    "barangay": "Centro",
+    "address": "Gen. Luna St., near Plaza Rizal",
+    "status": "verified",
+    "owner": {
+      "name": "Aling Nena's Carinderia Owner",
+      "email": "nena@kainwise.test"
+    },
+    "menu": [
+      {
+        "name": "Chicken Adobo + Rice",
+        "price": 85,
+        "recipe": "Chicken Adobo"
+      },
+      {
+        "name": "Sinigang na Baboy + Rice",
+        "price": 95,
+        "recipe": "Sinigang na Baboy"
+      },
+      {
+        "name": "Ginisang Monggo + Rice",
+        "price": 60,
+        "recipe": "Ginisang Monggo"
+      },
+      {
+        "name": "Tortang Talong + Rice",
+        "price": 55,
+        "recipe": "Tortang Talong"
+      },
+      {
+        "name": "Turon (2 pcs)",
+        "price": 25,
+        "recipe": "Turon"
+      }
+    ]
+  },
+  {
+    "name": "Kusina ni Mang Ben",
+    "description": "Big servings, budget prices. Known for kare-kare and sinigang.",
+    "area": "centro",
+    "barangay": "Centro",
+    "address": "Beside the Naga City People's Mall (public market)",
+    "status": "verified",
+    "owner": {
+      "name": "Kusina ni Mang Ben Owner",
+      "email": "m2@kainwise.test"
+    },
+    "menu": [
+      {
+        "name": "Beef Kare-Kare + Rice",
+        "price": 150,
+        "recipe": "Beef Kare-Kare"
+      },
+      {
+        "name": "Sinigang na Bangus + Rice",
+        "price": 100,
+        "recipe": "Sinigang na Bangus"
+      },
+      {
+        "name": "Pinakbet + Rice",
+        "price": 75,
+        "recipe": "Pinakbet"
+      },
+      {
+        "name": "Pancit Bihon (solo)",
+        "price": 50,
+        "recipe": "Pancit Bihon"
+      }
+    ]
+  },
+  {
+    "name": "Lutong Bahay sa Kanto",
+    "description": "Silog meals and merienda for students and night-shift workers.",
+    "area": "bagumbayan",
+    "barangay": "Bagumbayan Sur",
+    "address": "Near Ateneo de Naga University",
+    "status": "verified",
+    "owner": {
+      "name": "Lutong Bahay sa Kanto Owner",
+      "email": "m3@kainwise.test"
+    },
+    "menu": [
+      {
+        "name": "Tapsilog",
+        "price": 90
+      },
+      {
+        "name": "Longsilog",
+        "price": 75
+      },
+      {
+        "name": "Sinangag at Itlog",
+        "price": 45,
+        "recipe": "Sinangag at Itlog"
+      },
+      {
+        "name": "Lumpiang Shanghai (6 pcs) + Rice",
+        "price": 70
+      },
+      {
+        "name": "Ginisang Sardinas + Rice",
+        "price": 50,
+        "recipe": "Ginisang Sardinas at Pechay"
+      }
+    ]
+  },
+  {
+    "name": "Tita Lorna's Gulayan Kitchen",
+    "description": "Vegetable-forward Filipino dishes. Many vegetarian options.",
+    "area": "penafrancia",
+    "barangay": "Peñafrancia",
+    "address": "Peñafrancia Ave., near the Peñafrancia Shrine",
+    "status": "verified",
+    "owner": {
+      "name": "Tita Lorna's Gulayan Kitchen Owner",
+      "email": "m4@kainwise.test"
+    },
+    "menu": [
+      {
+        "name": "Adobong Kangkong + Rice",
+        "price": 45,
+        "recipe": "Adobong Kangkong"
+      },
+      {
+        "name": "Ginataang Kalabasa + Rice",
+        "price": 60,
+        "recipe": "Ginataang Kalabasa at Sitaw"
+      },
+      {
+        "name": "Lumpiang Gulay (3 pcs)",
+        "price": 40,
+        "recipe": "Lumpiang Gulay"
+      },
+      {
+        "name": "Tinolang Manok + Rice",
+        "price": 80,
+        "recipe": "Tinolang Manok"
+      },
+      {
+        "name": "Tortang Talong + Rice",
+        "price": 50,
+        "recipe": "Tortang Talong"
+      }
+    ]
+  },
+  {
+    "name": "Ihaw-Ihaw ni Kuya Jun",
+    "description": "Grilled favorites and seafood in the afternoon and evening.",
+    "area": "triangulo",
+    "barangay": "Triangulo",
+    "address": "Triangulo covered court area",
+    "status": "verified",
+    "owner": {
+      "name": "Ihaw-Ihaw ni Kuya Jun Owner",
+      "email": "m5@kainwise.test"
+    },
+    "menu": [
+      {
+        "name": "Inihaw na Liempo + Rice",
+        "price": 120
+      },
+      {
+        "name": "Pritong Tilapia + Rice",
+        "price": 85,
+        "recipe": "Pritong Tilapia"
+      },
+      {
+        "name": "Chicken Inasal + Rice",
+        "price": 110
+      },
+      {
+        "name": "Banana Cue (2 sticks)",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "name": "Bagong Luto Eatery",
+    "description": "New eatery awaiting verification.",
+    "area": "concepcion",
+    "barangay": "Concepcion Pequeña",
+    "address": "Near the Concepcion Pequeña barangay hall",
+    "status": "pending",
+    "owner": {
+      "name": "Bagong Luto Eatery Owner",
+      "email": "m6@kainwise.test"
+    },
+    "menu": [
+      {
+        "name": "Chicken Adobo + Rice",
+        "price": 70,
+        "recipe": "Chicken Adobo"
+      }
+    ]
+  }
+]

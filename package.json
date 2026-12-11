@@ -1,0 +1,22 @@
+{
+  "name": "kainwise",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "KainWise — Eat Smart. Spend Wise. Budget-aware Filipino meal recommendation PWA (frontend).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}
