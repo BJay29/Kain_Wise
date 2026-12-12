@@ -4,6 +4,7 @@ import { DEFAULT_PREFS } from '../lib/engine.js';
 import {
   getToken, setToken, authApi, recipesApi, ingredientsApi, merchantsApi, menuApi, favoritesApi, pantryApi, feedbackApi, activityApi, usersApi,
 } from '../lib/api.js';
+import { clearPrivateCache } from '../lib/offline.js';
 import { toIngredient, toMenuItem, toMerchant, toRecipe } from '../lib/mappers.js';
 
 const AppContext = createContext(null);
@@ -100,6 +101,7 @@ export function AppProvider({ children }) {
   // RequireRole sees user === null and redirects protected pages to /login.
   useEffect(() => {
     const onUnauthorized = () => {
+      clearPrivateCache();
       setData((d) => (d.user ? { ...d, user: null, favorites: [], feedback: [], activity: [], users: [] } : d));
       setLocalPantry(DEFAULT_PANTRY);
       toast('Your session has expired. Please log in again.', 'error');
@@ -141,6 +143,7 @@ export function AppProvider({ children }) {
   const signIn = async (request, body) => {
     try {
       const res = await request(body);
+      clearPrivateCache(); // never reuse saved data from a previous account
       setToken(res.accessToken);
       const next = await load();
       return { ok: true, user: next.user };
@@ -152,6 +155,7 @@ export function AppProvider({ children }) {
   const register = (body) => signIn(authApi.register, body);
   const logout = () => {
     setToken(null);
+    clearPrivateCache();
     setData((d) => ({ ...d, user: null, favorites: [], feedback: [], activity: [], users: [] }));
     setLocalPantry(DEFAULT_PANTRY);
   };
