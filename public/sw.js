@@ -27,18 +27,27 @@ function cacheKey(request, url) {
   return new Request(auth ? `${url.href}${url.search ? '&' : '?'}__kw=auth` : url.href);
 }
 
-// Network first. If the network fails, use the last saved response.
-async function apiRequest(request, url) {
+// Network first, but never make the user wait long when saved data exists.
+// If the server is slow (for example waking up on Render) or offline, answer with the
+// saved response right away. The request keeps running and updates the saved data.
+const SLOW_MS = 2500;
+
+async function apiRequest(request, url, event) {
   const cache = await caches.open(API_CACHE);
   const key = cacheKey(request, url);
-  try {
-    const res = await fetch(request);
+  const cached = await cache.match(key);
+
+  const network = fetch(request).then((res) => {
     if (res.ok) cache.put(key, res.clone());
-    else if (res.status >= 500) return (await cache.match(key)) || res;
     return res;
-  } catch {
-    return (await cache.match(key)) || Response.error();
-  }
+  });
+  event.waitUntil(network.catch(() => {})); // let it finish and update the saved data
+
+  if (!cached) return network; // first visit: nothing saved yet, so wait for the server
+
+  const slow = new Promise((resolve) => setTimeout(() => resolve(cached), SLOW_MS));
+  const answer = await Promise.race([network.catch(() => cached), slow]);
+  return answer.status >= 500 ? cached : answer;
 }
 
 // Remove everything saved for logged-in users (called on login and logout).
@@ -58,7 +67,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
 
   if (API_ORIGIN && url.origin === API_ORIGIN) {
-    event.respondWith(apiRequest(request, url));
+    event.respondWith(apiRequest(request, url, event));
     return;
   }
 

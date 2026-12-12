@@ -84,6 +84,16 @@ async function fetchAll() {
   return { user, ingredients, recipes, merchants: merchants.map((m) => ({ ...toMerchant(m), ...ratings[m.id] })), menuItems: items.map((i) => toMenuItem(i, recipes)), favorites, feedback, activity, users, pantry };
 }
 
+// Shown while the first data loads (a pulsing logo, no text).
+function LoadingScreen() {
+  return (
+    <div role="status" aria-label="Loading" style={{ minHeight: '100vh', display: 'grid', placeItems: 'center' }}>
+      <style>{'@keyframes kw-pulse{0%,100%{opacity:.5;transform:scale(.95)}50%{opacity:1;transform:scale(1)}}'}</style>
+      <img src="/icons/logo-mark-256.png" alt="" width="96" height="96" style={{ animation: 'kw-pulse 1.2s ease-in-out infinite' }} />
+    </div>
+  );
+}
+
 export function AppProvider({ children }) {
   const [data, setData] = useState(EMPTY);
   const [status, setStatus] = useState({ loading: true, error: '' });
@@ -206,15 +216,12 @@ export function AppProvider({ children }) {
     if (target) send(() => usersApi.updateRole(target.id, role));
   };
 
-  if (status.loading || status.error) {
+  if (status.loading) return <LoadingScreen />;
+  if (status.error) {
     return (
       <div className="container section" role="status">
-        <p>
-          {status.loading
-            ? 'Loading KainWise… The server may take up to a minute to wake up.'
-            : status.error}
-        </p>
-        {status.error && <button type="button" className="btn btn--primary" onClick={start}>Retry</button>}
+        <p>{status.error}</p>
+        <button type="button" className="btn btn--primary" onClick={start}>Retry</button>
       </div>
     );
   }
